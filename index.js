@@ -5,7 +5,7 @@ const app = express();
 app.get("/", (req, res) => {
     res.send("Deployment test successful");
 });
-
+console.log("HII")
 app.get("/health", (req, res) => {
     res.json({
         status: "ok",
